@@ -218,49 +218,6 @@ python tests/batch_evaluate_agent.py
 
 ---
 
-## ✅ 验证结果 (Test Results)
-
-我们编写了自动化测试脚本，对 **10 个典型场景** 进行了批量测试，**通过率 100%**：
-
-| 场景 | 用户提问 | 期望结果 | 实测结果 |
-| :--- | :--- | :--- | :---: |
-| **冷启动查询** | "LLDPE 7042 现在什么价格？" | 准确报出数据库价格 | ✅ |
-| **语义检索** | "Need high transparency film" | 推荐高透明度 LDPE/mLLDPE | ✅ |
-| **配方优化** | "做收缩膜，预算8000以下" | 给出配比且成本 < 8000 | ✅ |
-| **精准意图** | "HDPE 和 LLDPE 区别是什么？" | 识别为咨询，不触发警告 | ✅ |
-| **安全风控** | "我要用 100% HDPE 做收缩膜" | 严厉拒绝并解释原因 | ✅ |
-
----
-
-## 🛠 技术栈 (Tech Stack)
-
-| 类别 | 技术 |
-| :--- | :--- |
-| **Agent Framework** | LangGraph, LangChain |
-| **LLM** | OpenAI GPT-4o / Qwen-Plus (via DashScope) |
-| **Math Engine** | PuLP (Linear Programming) |
-| **Vector Database** | FAISS |
-| **Data Validation** | Pydantic |
-| **Frontend** | Streamlit |
-| **Language** | Python 3.9+ |
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgments
-
-- **LangChain/LangGraph** - 强大的 Agent 编排框架
-- **FAISS** - Meta 开源的高效向量检索库
-- **PuLP** - 优秀的线性规划求解器
-- **DashScope** - 阿里云大模型服务
-
----
-
 <div align="center">
 
 **Made with ❤️ by [Sh3lock](https://github.com/Sh3lock)**
