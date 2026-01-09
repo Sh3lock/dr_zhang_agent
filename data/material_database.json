@@ -1,0 +1,1064 @@
+{
+  "materials": [
+    {
+      "grade_name": "LLDPE 7042",
+      "category": "LLDPE",
+      "price": {
+        "value": 8350.0,
+        "currency": "CNY",
+        "range_min": 8200.0,
+        "range_max": 8500.0,
+        "date": "2026-01-08",
+        "source": "Sunsirs Market Monitor",
+        "url": "http://www.sunsirs.com/commodity/price/LLDPE-7042"
+      },
+      "properties": {
+        "density": 0.92,
+        "melt_index": 2.0,
+        "tensile_strength": 11.0,
+        "function_description": "General purpose blown film, good tensile strength."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": "The industry standard for general packaging."
+    },
+    {
+      "grade_name": "LDPE 2426H",
+      "category": "LDPE",
+      "price": {
+        "value": 9200.0,
+        "currency": "CNY",
+        "range_min": 9100.0,
+        "range_max": 9400.0,
+        "date": "2026-01-08",
+        "source": "Made-in-China Trading",
+        "url": null
+      },
+      "properties": {
+        "density": 0.923,
+        "melt_index": 2.0,
+        "tensile_strength": 14.0,
+        "function_description": "High clarity, good processability."
+      },
+      "tags": [
+        "High Clarity",
+        "Glossy",
+        "High Shrink",
+        "Expensive"
+      ],
+      "notes": "Ideal for shiny shrink films."
+    },
+    {
+      "grade_name": "HDPE 5000S",
+      "category": "HDPE",
+      "price": {
+        "value": 8600.0,
+        "currency": "CNY",
+        "range_min": 8500.0,
+        "range_max": 8800.0,
+        "date": "2026-01-08",
+        "source": "Sinopec Spot Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.954,
+        "melt_index": 0.9,
+        "tensile_strength": 22.0,
+        "function_description": "High stiffness, yarn grade, low shrinkage."
+      },
+      "tags": [
+        "Low Shrink",
+        "Rigid"
+      ],
+      "notes": "Warning: Too stiff for shrink film applications."
+    },
+    {
+      "grade_name": "mLLDPE 1018",
+      "category": "mLLDPE",
+      "price": {
+        "value": 9600.0,
+        "currency": "CNY",
+        "range_min": 9400.0,
+        "range_max": 9800.0,
+        "date": "2026-01-08",
+        "source": "ExxonMobil Dist. Quote",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 1.0,
+        "tensile_strength": 35.0,
+        "function_description": "Metallocene, Superior toughness and puncture resistance."
+      },
+      "tags": [
+        "Super Tough",
+        "Expensive",
+        "High Performance",
+        "Down-gauging"
+      ],
+      "notes": "Premium material for down-gauging."
+    },
+    {
+      "grade_name": "LLDPE 7050",
+      "category": "LLDPE",
+      "price": {
+        "value": 8400.0,
+        "currency": "CNY",
+        "range_min": 8300.0,
+        "range_max": 8500.0,
+        "date": "2026-01-05",
+        "source": "Plastic Exchange",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 2.0,
+        "tensile_strength": 12.0,
+        "function_description": "Agricultural film grade."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose",
+        "Agri-Film"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "LDPE 2102",
+      "category": "LDPE",
+      "price": {
+        "value": 9350.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2026-01-05",
+        "source": "Market Average",
+        "url": null
+      },
+      "properties": {
+        "density": 0.921,
+        "melt_index": 2.5,
+        "tensile_strength": null,
+        "function_description": "High transparency packaging."
+      },
+      "tags": [
+        "Glossy",
+        "High Shrink",
+        "Expensive"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "HDPE 5502",
+      "category": "HDPE",
+      "price": {
+        "value": 8700.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2026-01-05",
+        "source": "Spot",
+        "url": null
+      },
+      "properties": {
+        "density": 0.955,
+        "melt_index": 0.35,
+        "tensile_strength": 25.0,
+        "function_description": "Blow molding grade, very rigid."
+      },
+      "tags": [
+        "Low Shrink",
+        "Rigid"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "mLLDPE 3518",
+      "category": "mLLDPE",
+      "price": {
+        "value": 9800.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2026-01-05",
+        "source": "Dow Chemical List",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 3.5,
+        "tensile_strength": null,
+        "function_description": "Cast film grade, excellent optics."
+      },
+      "tags": [
+        "High Clarity",
+        "High Performance",
+        "Expensive",
+        "Down-gauging",
+        "Super Tough"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "LLDPE 1002",
+      "category": "LLDPE",
+      "price": {
+        "value": 8250.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2026-01-06",
+        "source": "Regional Quote",
+        "url": null
+      },
+      "properties": {
+        "density": 0.919,
+        "melt_index": 2.0,
+        "tensile_strength": null,
+        "function_description": "Standard industrial liner grade."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "LDPE 2001",
+      "category": "LDPE",
+      "price": {
+        "value": 9150.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2026-01-06",
+        "source": "Trading Platform",
+        "url": null
+      },
+      "properties": {
+        "density": 0.92,
+        "melt_index": 1.8,
+        "tensile_strength": null,
+        "function_description": "Heavy duty sack grade."
+      },
+      "tags": [
+        "Glossy",
+        "High Shrink",
+        "Expensive"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LLDPE 7042",
+      "category": "LLDPE",
+      "price": {
+        "value": 6500.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2026-01-05",
+        "source": "SunSirs/Zhenhai Refining",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 2.0,
+        "tensile_strength": 11.0,
+        "function_description": "Standard C4-Butene blown film grade. High tensile strength, good toughness. Used for agricultural film and garbage bags."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose",
+        "Agri-Film"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "PetroChina LLDPE 7042",
+      "category": "LLDPE",
+      "price": {
+        "value": 6300.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "PetroChina Fushun Enterprise Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 2.0,
+        "tensile_strength": 11.0,
+        "function_description": "Commodity film grade. Slight price advantage over Sinopec in North China markets. Used for liners and sacks."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LLDPE 2001",
+      "category": "LLDPE",
+      "price": {
+        "value": 6450.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Sinopec Guangzhou Enterprise Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.92,
+        "melt_index": 2.0,
+        "tensile_strength": 12.0,
+        "function_description": "High transparency film grade. Contains slip/antiblock. Ideal for garment bags and consumer packaging."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LLDPE 9047",
+      "category": "LLDPE",
+      "price": {
+        "value": 6300.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Panjin Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 1.0,
+        "tensile_strength": 24.0,
+        "function_description": "Fractional melt C6-Hexene grade. Superior toughness for greenhouse films and heavy duty sacks."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LLDPE 7050",
+      "category": "LLDPE",
+      "price": {
+        "value": 6600.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Suzhou Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.923,
+        "melt_index": 2.0,
+        "tensile_strength": 11.0,
+        "function_description": "Agricultural film grade with higher density for better creep resistance and stiffness."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose",
+        "Agri-Film"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LLDPE 1002B",
+      "category": "LLDPE",
+      "price": {
+        "value": 8325.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Northeast China Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 2.0,
+        "tensile_strength": 10.0,
+        "function_description": "Cast film grade. Barefoot (no additives) formulation suitable for stretch wrap applications requiring cling."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Lotrene Q2018H",
+      "category": "LLDPE",
+      "price": {
+        "value": 6700.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Ningbo Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 2.0,
+        "tensile_strength": 11.0,
+        "function_description": "Imported C4 grade. High slip (1500ppm) and antiblock (3200ppm) for high-speed converting lines."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sabic LLDPE 118WJ",
+      "category": "LLDPE",
+      "price": {
+        "value": 7488.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-01",
+        "source": "Import Parity CFR China",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 1.0,
+        "tensile_strength": 12.0,
+        "function_description": "TNPP-free Butene grade. Food contact compliant. Balanced toughness for general packaging."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "ExxonMobil LLDPE LL 1002",
+      "category": "LLDPE",
+      "price": {
+        "value": 6840.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-08-29",
+        "source": "CFR Southeast Asia/China Proxy",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 2.0,
+        "tensile_strength": 10.0,
+        "function_description": "Standard C4 blown film resin. Excellent processability for blending with LDPE."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LLDPE 8320",
+      "category": "LLDPE",
+      "price": {
+        "value": 7550.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Shanghai Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.924,
+        "melt_index": 20.0,
+        "tensile_strength": 9.0,
+        "function_description": "High melt index injection molding grade. Used for lids, containers, and masterbatch carriers."
+      },
+      "tags": [
+        "Toughness",
+        "Budget",
+        "General Purpose"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "PetroChina LDPE 2426H",
+      "category": "LDPE",
+      "price": {
+        "value": 8150.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Hangzhou Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.924,
+        "melt_index": 2.0,
+        "tensile_strength": 11.0,
+        "function_description": "Tubular process film grade. High clarity and good machinability. Standard for flexible packaging."
+      },
+      "tags": [
+        "High Clarity",
+        "Glossy",
+        "Budget",
+        "High Shrink"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec Maoming LDPE 2426K",
+      "category": "LDPE",
+      "price": {
+        "value": 9400.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Sinopec Maoming Enterprise Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.925,
+        "melt_index": 4.0,
+        "tensile_strength": 9.0,
+        "function_description": "High flow film grade. Excellent drawdown for thin gauge laundry bags and zipper bags."
+      },
+      "tags": [
+        "Glossy",
+        "High Shrink",
+        "Expensive"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LDPE 1C7A",
+      "category": "LDPE",
+      "price": {
+        "value": 7600.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Sinopec Yangzi Enterprise Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.917,
+        "melt_index": 7.0,
+        "tensile_strength": 8.0,
+        "function_description": "Extrusion coating grade. High flow and neck-in stability for coating paper, board, and aluminum foil."
+      },
+      "tags": [
+        "Glossy",
+        "Budget",
+        "High Shrink"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LDPE N220",
+      "category": "LDPE",
+      "price": {
+        "value": 8816.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2026-01-08",
+        "source": "SunSirs Spot Monitoring",
+        "url": null
+      },
+      "properties": {
+        "density": 0.922,
+        "melt_index": 0.25,
+        "tensile_strength": 14.0,
+        "function_description": "Heavy duty agricultural film grade. Fractional melt index provides superior melt strength for wide films."
+      },
+      "tags": [
+        "Glossy",
+        "High Shrink",
+        "Agri-Film"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Qatar Lotrene FD0274",
+      "category": "LDPE",
+      "price": {
+        "value": 8300.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Ningbo Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.923,
+        "melt_index": 2.4,
+        "tensile_strength": 11.0,
+        "function_description": "High clarity film grade. Contains slip/antiblock. Ideal for high-speed automatic packaging lines."
+      },
+      "tags": [
+        "High Clarity",
+        "Glossy",
+        "Budget",
+        "High Shrink"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Iran LDPE 2102TX00",
+      "category": "LDPE",
+      "price": {
+        "value": 9800.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Zhengzhou Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.921,
+        "melt_index": 1.9,
+        "tensile_strength": 13.0,
+        "function_description": "General purpose film grade. Excellent optical properties and toughness. Widely used for shrink film."
+      },
+      "tags": [
+        "Glossy",
+        "High Shrink",
+        "Expensive"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "LyondellBasell LDPE 2420D",
+      "category": "LDPE",
+      "price": {
+        "value": 8400.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Panjin Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.923,
+        "melt_index": 0.25,
+        "tensile_strength": 20.0,
+        "function_description": "Non-additivated fractional melt grade. Used for heavy duty shrink films and pharmaceutical packaging."
+      },
+      "tags": [
+        "Glossy",
+        "Budget",
+        "High Shrink"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "PetroChina LDPE 2426F",
+      "category": "LDPE",
+      "price": {
+        "value": 8150.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "PetroChina Daqing Enterprise Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.922,
+        "melt_index": 0.75,
+        "tensile_strength": 18.0,
+        "function_description": "Heavy duty packaging film. Low melt index for enhanced impact strength and seal integrity."
+      },
+      "tags": [
+        "Glossy",
+        "Budget",
+        "High Shrink"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LDPE LD100AC",
+      "category": "LDPE",
+      "price": {
+        "value": 8700.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-04",
+        "source": "China Plastics City Spot",
+        "url": null
+      },
+      "properties": {
+        "density": 0.923,
+        "melt_index": 2.0,
+        "tensile_strength": 10.0,
+        "function_description": "Blown film grade. Good balance of mechanical and optical properties. Used for shopping bags."
+      },
+      "tags": [
+        "Glossy",
+        "High Shrink"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec LDPE LD165",
+      "category": "LDPE",
+      "price": {
+        "value": 7800.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Zhongtian Hechuang Enterprise Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.92,
+        "melt_index": 4.5,
+        "tensile_strength": 9.0,
+        "function_description": "Coating and lamination grade. High flow rate for efficient processing in multilayer structures."
+      },
+      "tags": [
+        "Glossy",
+        "Budget",
+        "High Shrink"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec HDPE 6098",
+      "category": "HDPE",
+      "price": {
+        "value": 7893.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2026-01-07",
+        "source": "China Domestic Price Avg",
+        "url": null
+      },
+      "properties": {
+        "density": 0.952,
+        "melt_index": 0.05,
+        "tensile_strength": 23.0,
+        "function_description": "HMW-HDPE Film grade. Bimodal molecular weight distribution for high strength thin grocery sacks."
+      },
+      "tags": [
+        "Budget",
+        "Low Shrink",
+        "Rigid"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec HDPE 5000S",
+      "category": "HDPE",
+      "price": {
+        "value": 7150.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-10",
+        "source": "Yangtze Petrochemical Spot",
+        "url": null
+      },
+      "properties": {
+        "density": 0.954,
+        "melt_index": 0.9,
+        "tensile_strength": 23.0,
+        "function_description": "Versatile grade used for monofilament (yarn/rope) and film blending to increase stiffness."
+      },
+      "tags": [
+        "Budget",
+        "Low Shrink",
+        "Rigid"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Marlex HDPE TR144",
+      "category": "HDPE",
+      "price": {
+        "value": 7500.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Shanghai Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.946,
+        "melt_index": 0.18,
+        "tensile_strength": 24.0,
+        "function_description": "Standard film grade. Excellent toughness and puncture resistance. Used for liners and t-shirt bags."
+      },
+      "tags": [
+        "Budget",
+        "Low Shrink",
+        "Rigid"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec HDPE 7000F",
+      "category": "HDPE",
+      "price": {
+        "value": 7800.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Yangzi Petrochemical Enterprise Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.952,
+        "melt_index": 0.04,
+        "tensile_strength": 27.0,
+        "function_description": "Extra High Molecular Weight film grade. Capable of extreme down-gauging (10 microns)."
+      },
+      "tags": [
+        "Budget",
+        "Low Shrink",
+        "Rigid"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec HDPE 5502",
+      "category": "HDPE",
+      "price": {
+        "value": 6920.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Sinopec-SK Wuhan Enterprise Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.955,
+        "melt_index": 0.35,
+        "tensile_strength": 27.0,
+        "function_description": "Blow molding grade. High rigidity and stress crack resistance. Used for detergent bottles and containers."
+      },
+      "tags": [
+        "Budget",
+        "Low Shrink",
+        "Rigid"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "PetroChina HDPE 5502BN",
+      "category": "HDPE",
+      "price": {
+        "value": 6900.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Shanghai Regional Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.955,
+        "melt_index": 0.35,
+        "tensile_strength": 27.0,
+        "function_description": "Blow molding copolymer. Excellent stiffness/ESCR balance. Standard for household chemical bottles."
+      },
+      "tags": [
+        "Budget",
+        "Low Shrink",
+        "Rigid"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "ExxonMobil Exceed 1018MA",
+      "category": "mLLDPE",
+      "price": {
+        "value": 8928.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-01",
+        "source": "China Import Spot Avg",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 1.0,
+        "tensile_strength": 60.0,
+        "function_description": "Metallocene C6. Superior tensile, impact, and puncture strength. Standard for high-performance lamination."
+      },
+      "tags": [
+        "Super Tough",
+        "High Performance",
+        "Down-gauging"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "ExxonMobil Exceed 3518CB",
+      "category": "mLLDPE",
+      "price": {
+        "value": 8928.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-01",
+        "source": "China Import Spot Avg",
+        "url": null
+      },
+      "properties": {
+        "density": 0.918,
+        "melt_index": 3.5,
+        "tensile_strength": 45.0,
+        "function_description": "Metallocene C6 cast film grade. High melt index for faster line speeds in stretch film production."
+      },
+      "tags": [
+        "Super Tough",
+        "High Performance",
+        "Down-gauging"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Dow Elite 5400G",
+      "category": "mLLDPE",
+      "price": {
+        "value": 8496.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-01",
+        "source": "Estimated Import Spot",
+        "url": null
+      },
+      "properties": {
+        "density": 0.916,
+        "melt_index": 1.0,
+        "tensile_strength": 56.0,
+        "function_description": "Enhanced Polyethylene (INSITE). Very low seal initiation temperature and high hot tack for FFS packaging."
+      },
+      "tags": [
+        "Super Tough",
+        "Budget",
+        "High Performance",
+        "Down-gauging"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "ExxonMobil Enable 4002",
+      "category": "mLLDPE",
+      "price": {
+        "value": 8820.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-01",
+        "source": "Estimated Import Spot",
+        "url": null
+      },
+      "properties": {
+        "density": 0.94,
+        "melt_index": 0.25,
+        "tensile_strength": 49.0,
+        "function_description": "Medium density metallocene. Unique combination of processing ease (LDPE-like) and stiffness. Used for shrink collation."
+      },
+      "tags": [
+        "Super Tough",
+        "High Performance",
+        "Down-gauging"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Mitsui Evolue SP1520",
+      "category": "mLLDPE",
+      "price": {
+        "value": 8280.0,
+        "currency": "CNY",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-01",
+        "source": "Estimated Import Spot",
+        "url": null
+      },
+      "properties": {
+        "density": 0.915,
+        "melt_index": 2.0,
+        "tensile_strength": 40.0,
+        "function_description": "Metallocene LLDPE. High transparency and excellent heat seal strength. Ideal for liquid packaging."
+      },
+      "tags": [
+        "Super Tough",
+        "Budget",
+        "High Performance",
+        "Down-gauging"
+      ],
+      "notes": null
+    },
+    {
+      "grade_name": "Sinopec HDPE 1158HS",
+      "category": "HDPE",
+      "price": {
+        "value": 7850.0,
+        "currency": "CNY/ton",
+        "range_min": null,
+        "range_max": null,
+        "date": "2025-12-26",
+        "source": "Sinopec Zhenhai Enterprise Price",
+        "url": null
+      },
+      "properties": {
+        "density": 0.951,
+        "melt_index": 2.7,
+        "tensile_strength": 25.0,
+        "function_description": "Large blow molding grade. High rigidity and impact resistance for industrial drums and tanks."
+      },
+      "tags": [
+        "Budget",
+        "Low Shrink",
+        "Rigid"
+      ],
+      "notes": null
+    }
+  ],
+  "updated_at": "2026-01-09",
+  "version": "1.0"
+}

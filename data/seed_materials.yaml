@@ -1,0 +1,535 @@
+materials:
+- grade_name: LLDPE 7042
+  category: LLDPE
+  price:
+    value: 6615.0
+    date: '2026-01-08'
+    source: sunsirs.com
+    url: http://www.sunsirs.com/commodity/price/LLDPE-7042
+    currency: CNY
+  properties:
+    density: 0.92
+    melt_index: 2.0
+    tensile_strength: 11
+    function_description: General purpose blown film, good tensile strength.
+  notes: The industry standard for general packaging.
+- grade_name: LDPE 2426H
+  category: LDPE
+  price:
+    value: 9216.0
+    date: '2026-01-08'
+    source: sunsirs.com
+    currency: CNY
+  properties:
+    density: 0.923
+    melt_index: 2.0
+    tensile_strength: 14
+    function_description: High clarity, good processability.
+  notes: Ideal for shiny shrink films.
+- grade_name: HDPE 5000S
+  category: HDPE
+  price:
+    value: 6487.0
+    date: '2026-01-08'
+    source: tradingeconomics.com
+    currency: CNY
+  properties:
+    density: 0.954
+    melt_index: 0.9
+    tensile_strength: 22
+    function_description: High stiffness, yarn grade, low shrinkage.
+  notes: 'Warning: Too stiff for shrink film applications.'
+- grade_name: mLLDPE 1018
+  category: mLLDPE
+  price:
+    value: 9600
+    range_min: 9400
+    range_max: 9800
+    date: '2026-01-08'
+    source: ExxonMobil Dist. Quote
+  properties:
+    density: 0.918
+    melt_index: 1.0
+    tensile_strength: 35
+    function_description: Metallocene, Superior toughness and puncture resistance.
+  notes: Premium material for down-gauging.
+- grade_name: LLDPE 7050
+  category: LLDPE
+  price:
+    value: 8400
+    range_min: 8300
+    range_max: 8500
+    date: '2026-01-05'
+    source: Plastic Exchange
+  properties:
+    density: 0.918
+    melt_index: 2.0
+    tensile_strength: 12
+    function_description: Agricultural film grade.
+- grade_name: LDPE 2102
+  category: LDPE
+  price:
+    value: 9350
+    date: '2026-01-05'
+    source: Market Average
+  properties:
+    density: 0.921
+    melt_index: 2.5
+    function_description: High transparency packaging.
+- grade_name: HDPE 5502
+  category: HDPE
+  price:
+    value: 8700
+    date: '2026-01-05'
+    source: Spot
+  properties:
+    density: 0.955
+    melt_index: 0.35
+    tensile_strength: 25
+    function_description: Blow molding grade, very rigid.
+- grade_name: mLLDPE 3518
+  category: mLLDPE
+  price:
+    value: 9800
+    date: '2026-01-05'
+    source: Dow Chemical List
+  properties:
+    density: 0.918
+    melt_index: 3.5
+    function_description: Cast film grade, excellent optics.
+- grade_name: LLDPE 1002
+  category: LLDPE
+  price:
+    value: 8250
+    date: '2026-01-06'
+    source: Regional Quote
+  properties:
+    density: 0.919
+    melt_index: 2.0
+    function_description: Standard industrial liner grade.
+- grade_name: LDPE 2001
+  category: LDPE
+  price:
+    value: 9150
+    date: '2026-01-06'
+    source: Trading Platform
+  properties:
+    density: 0.92
+    melt_index: 1.8
+    function_description: Heavy duty sack grade.
+- grade_name: Sinopec LLDPE 7042
+  category: LLDPE
+  price:
+    value: 6500
+    currency: CNY/ton
+    date: '2026-01-05'
+    source: SunSirs/Zhenhai Refining
+  properties:
+    density: 0.918
+    melt_index: 2.0
+    tensile_strength: 11
+    function_description: Standard C4-Butene blown film grade. High tensile strength,
+      good toughness. Used for agricultural film and garbage bags.
+- grade_name: PetroChina LLDPE 7042
+  category: LLDPE
+  price:
+    value: 6300
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: PetroChina Fushun Enterprise Price
+  properties:
+    density: 0.918
+    melt_index: 2.0
+    tensile_strength: 11
+    function_description: Commodity film grade. Slight price advantage over Sinopec
+      in North China markets. Used for liners and sacks.
+- grade_name: Sinopec LLDPE 2001
+  category: LLDPE
+  price:
+    value: 6450
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Sinopec Guangzhou Enterprise Price
+  properties:
+    density: 0.92
+    melt_index: 2.0
+    tensile_strength: 12
+    function_description: High transparency film grade. Contains slip/antiblock. Ideal
+      for garment bags and consumer packaging.
+- grade_name: Sinopec LLDPE 9047
+  category: LLDPE
+  price:
+    value: 6300
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Panjin Regional Price
+  properties:
+    density: 0.918
+    melt_index: 1.0
+    tensile_strength: 24
+    function_description: Fractional melt C6-Hexene grade. Superior toughness for
+      greenhouse films and heavy duty sacks.
+- grade_name: Sinopec LLDPE 7050
+  category: LLDPE
+  price:
+    value: 6600
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Suzhou Regional Price
+  properties:
+    density: 0.923
+    melt_index: 2.0
+    tensile_strength: 11
+    function_description: Agricultural film grade with higher density for better creep
+      resistance and stiffness.
+- grade_name: Sinopec LLDPE 1002B
+  category: LLDPE
+  price:
+    value: 8325
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Northeast China Regional Price
+  properties:
+    density: 0.918
+    melt_index: 2.0
+    tensile_strength: 10
+    function_description: Cast film grade. Barefoot (no additives) formulation suitable
+      for stretch wrap applications requiring cling.
+- grade_name: Lotrene Q2018H
+  category: LLDPE
+  price:
+    value: 6700
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Ningbo Regional Price
+  properties:
+    density: 0.918
+    melt_index: 2.0
+    tensile_strength: 11
+    function_description: Imported C4 grade. High slip (1500ppm) and antiblock (3200ppm)
+      for high-speed converting lines.
+- grade_name: Sabic LLDPE 118WJ
+  category: LLDPE
+  price:
+    value: 1040
+    currency: USD/ton
+    date: '2025-12-01'
+    source: Import Parity CFR China
+  properties:
+    density: 0.918
+    melt_index: 1.0
+    tensile_strength: 12
+    function_description: TNPP-free Butene grade. Food contact compliant. Balanced
+      toughness for general packaging.
+- grade_name: ExxonMobil LLDPE LL 1002
+  category: LLDPE
+  price:
+    value: 950
+    currency: USD/ton
+    date: '2025-08-29'
+    source: CFR Southeast Asia/China Proxy
+  properties:
+    density: 0.918
+    melt_index: 2.0
+    tensile_strength: 10
+    function_description: Standard C4 blown film resin. Excellent processability for
+      blending with LDPE.
+- grade_name: Sinopec LLDPE 8320
+  category: LLDPE
+  price:
+    value: 7550
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Shanghai Regional Price
+  properties:
+    density: 0.924
+    melt_index: 20
+    tensile_strength: 9
+    function_description: High melt index injection molding grade. Used for lids,
+      containers, and masterbatch carriers.
+- grade_name: PetroChina LDPE 2426H
+  category: LDPE
+  price:
+    value: 8150
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Hangzhou Regional Price
+  properties:
+    density: 0.924
+    melt_index: 2.0
+    tensile_strength: 11
+    function_description: Tubular process film grade. High clarity and good machinability.
+      Standard for flexible packaging.
+- grade_name: Sinopec Maoming LDPE 2426K
+  category: LDPE
+  price:
+    value: 9400
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Sinopec Maoming Enterprise Price
+  properties:
+    density: 0.925
+    melt_index: 4.0
+    tensile_strength: 9
+    function_description: High flow film grade. Excellent drawdown for thin gauge
+      laundry bags and zipper bags.
+- grade_name: Sinopec LDPE 1C7A
+  category: LDPE
+  price:
+    value: 7600
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Sinopec Yangzi Enterprise Price
+  properties:
+    density: 0.917
+    melt_index: 7.0
+    tensile_strength: 8
+    function_description: Extrusion coating grade. High flow and neck-in stability
+      for coating paper, board, and aluminum foil.
+- grade_name: Sinopec LDPE N220
+  category: LDPE
+  price:
+    value: 8816
+    currency: CNY/ton
+    date: '2026-01-08'
+    source: SunSirs Spot Monitoring
+  properties:
+    density: 0.922
+    melt_index: 0.25
+    tensile_strength: 14
+    function_description: Heavy duty agricultural film grade. Fractional melt index
+      provides superior melt strength for wide films.
+- grade_name: Qatar Lotrene FD0274
+  category: LDPE
+  price:
+    value: 8300
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Ningbo Regional Price
+  properties:
+    density: 0.923
+    melt_index: 2.4
+    tensile_strength: 11
+    function_description: High clarity film grade. Contains slip/antiblock. Ideal
+      for high-speed automatic packaging lines.
+- grade_name: Iran LDPE 2102TX00
+  category: LDPE
+  price:
+    value: 9800
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Zhengzhou Regional Price
+  properties:
+    density: 0.921
+    melt_index: 1.9
+    tensile_strength: 13
+    function_description: General purpose film grade. Excellent optical properties
+      and toughness. Widely used for shrink film.
+- grade_name: LyondellBasell LDPE 2420D
+  category: LDPE
+  price:
+    value: 8400
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Panjin Regional Price
+  properties:
+    density: 0.923
+    melt_index: 0.25
+    tensile_strength: 20
+    function_description: Non-additivated fractional melt grade. Used for heavy duty
+      shrink films and pharmaceutical packaging.
+- grade_name: PetroChina LDPE 2426F
+  category: LDPE
+  price:
+    value: 8150
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: PetroChina Daqing Enterprise Price
+  properties:
+    density: 0.922
+    melt_index: 0.75
+    tensile_strength: 18
+    function_description: Heavy duty packaging film. Low melt index for enhanced impact
+      strength and seal integrity.
+- grade_name: Sinopec LDPE LD100AC
+  category: LDPE
+  price:
+    value: 8700
+    currency: CNY/ton
+    date: '2025-12-04'
+    source: China Plastics City Spot
+  properties:
+    density: 0.923
+    melt_index: 2.0
+    tensile_strength: 10
+    function_description: Blown film grade. Good balance of mechanical and optical
+      properties. Used for shopping bags.
+- grade_name: Sinopec LDPE LD165
+  category: LDPE
+  price:
+    value: 7800
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Zhongtian Hechuang Enterprise Price
+  properties:
+    density: 0.92
+    melt_index: 4.5
+    tensile_strength: 9
+    function_description: Coating and lamination grade. High flow rate for efficient
+      processing in multilayer structures.
+- grade_name: Sinopec HDPE 6098
+  category: HDPE
+  price:
+    value: 7893
+    currency: CNY/ton
+    date: '2026-01-07'
+    source: China Domestic Price Avg
+  properties:
+    density: 0.952
+    melt_index: 0.05
+    tensile_strength: 23
+    function_description: HMW-HDPE Film grade. Bimodal molecular weight distribution
+      for high strength thin grocery sacks.
+- grade_name: Sinopec HDPE 5000S
+  category: HDPE
+  price:
+    value: 7150
+    currency: CNY/ton
+    date: '2025-12-10'
+    source: Yangtze Petrochemical Spot
+  properties:
+    density: 0.954
+    melt_index: 0.9
+    tensile_strength: 23
+    function_description: Versatile grade used for monofilament (yarn/rope) and film
+      blending to increase stiffness.
+- grade_name: Marlex HDPE TR144
+  category: HDPE
+  price:
+    value: 7500
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Shanghai Regional Price
+  properties:
+    density: 0.946
+    melt_index: 0.18
+    tensile_strength: 24
+    function_description: Standard film grade. Excellent toughness and puncture resistance.
+      Used for liners and t-shirt bags.
+- grade_name: Sinopec HDPE 7000F
+  category: HDPE
+  price:
+    value: 7800
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Yangzi Petrochemical Enterprise Price
+  properties:
+    density: 0.952
+    melt_index: 0.04
+    tensile_strength: 27
+    function_description: Extra High Molecular Weight film grade. Capable of extreme
+      down-gauging (10 microns).
+- grade_name: Sinopec HDPE 5502
+  category: HDPE
+  price:
+    value: 6920
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Sinopec-SK Wuhan Enterprise Price
+  properties:
+    density: 0.955
+    melt_index: 0.35
+    tensile_strength: 27
+    function_description: Blow molding grade. High rigidity and stress crack resistance.
+      Used for detergent bottles and containers.
+- grade_name: PetroChina HDPE 5502BN
+  category: HDPE
+  price:
+    value: 6900
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Shanghai Regional Price
+  properties:
+    density: 0.955
+    melt_index: 0.35
+    tensile_strength: 27
+    function_description: Blow molding copolymer. Excellent stiffness/ESCR balance.
+      Standard for household chemical bottles.
+- grade_name: ExxonMobil Exceed 1018MA
+  category: mLLDPE
+  price:
+    value: 1240
+    currency: USD/ton
+    date: '2025-12-01'
+    source: China Import Spot Avg
+  properties:
+    density: 0.918
+    melt_index: 1.0
+    tensile_strength: 60
+    function_description: Metallocene C6. Superior tensile, impact, and puncture strength.
+      Standard for high-performance lamination.
+- grade_name: ExxonMobil Exceed 3518CB
+  category: mLLDPE
+  price:
+    value: 1240
+    currency: USD/ton
+    date: '2025-12-01'
+    source: China Import Spot Avg
+  properties:
+    density: 0.918
+    melt_index: 3.5
+    tensile_strength: 45
+    function_description: Metallocene C6 cast film grade. High melt index for faster
+      line speeds in stretch film production.
+- grade_name: Dow Elite 5400G
+  category: mLLDPE
+  price:
+    value: 1180
+    currency: USD/ton
+    date: '2025-12-01'
+    source: Estimated Import Spot
+  properties:
+    density: 0.916
+    melt_index: 1.0
+    tensile_strength: 56
+    function_description: Enhanced Polyethylene (INSITE). Very low seal initiation
+      temperature and high hot tack for FFS packaging.
+- grade_name: ExxonMobil Enable 4002
+  category: mLLDPE
+  price:
+    value: 1225
+    currency: USD/ton
+    date: '2025-12-01'
+    source: Estimated Import Spot
+  properties:
+    density: 0.94
+    melt_index: 0.25
+    tensile_strength: 49
+    function_description: Medium density metallocene. Unique combination of processing
+      ease (LDPE-like) and stiffness. Used for shrink collation.
+- grade_name: Mitsui Evolue SP1520
+  category: mLLDPE
+  price:
+    value: 1150
+    currency: USD/ton
+    date: '2025-12-01'
+    source: Estimated Import Spot
+  properties:
+    density: 0.915
+    melt_index: 2.0
+    tensile_strength: 40
+    function_description: Metallocene LLDPE. High transparency and excellent heat
+      seal strength. Ideal for liquid packaging.
+- grade_name: Sinopec HDPE 1158HS
+  category: HDPE
+  price:
+    value: 7850
+    currency: CNY/ton
+    date: '2025-12-26'
+    source: Sinopec Zhenhai Enterprise Price
+  properties:
+    density: 0.951
+    melt_index: 2.7
+    tensile_strength: 25
+    function_description: Large blow molding grade. High rigidity and impact resistance
+      for industrial drums and tanks.
